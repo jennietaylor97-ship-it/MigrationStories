@@ -7,7 +7,7 @@
 layout: essay
 
 # Title of your project
-title: Overnight Citizens: Four Centuries of Apodaca Family Migration in New Mexico  
+title: "Overnight Citizens: Four Centuries of Apodaca Family Migration in New Mexico"  
 
 # Your name and course (shown under the title)
 student: Jennifer Taylor
