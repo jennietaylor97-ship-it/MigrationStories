@@ -69,9 +69,9 @@ The migration of the Apodaca family is a story based on duty rather than choice.
   caption="Tomas Taylor, speaking about the Apodaca migration story with changing borders, (Taylor 2026). Interview by Jennifer Taylor, Rio Rancho, November 1, 2026."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+Rooted Before the Border
 
-This sample paragraph describes the journey as a whole. Draw upon your oral history to discuss the personal goals for the family members moving to a different geographic area. Were there personal push (motivations to leave), pull (motivations to move to the destination), or chain migration (family/community connections) factors for migration? What specific opportunities, challenges, disruptions, changes resulted for specific famliy members? How did it meet expectations or require adjustments? Be as specific as you can.  Cite relevant class sources explains how this relates to broader patterns of migration history using  Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+For the Apodaca family, the concept of "migration" is a misnomer; their history is defined by deep ancestral ties to the land long before the formation of modern borders. Rather than a voluntary journey driven by personal push or pull factors, their presence in New Mexico originated from colonial military obligations under the Spanish Crown. The family experienced multiple forced disruptions as the region transitioned through four distinct political regimes: Indigenous territory, New Spain, Mexico, and the United States. Consequently, the family’s story is not one of relocation, but of endurance—underscoring the sentiment that "we didn't cross the border, the border crossed us." 
 
 
 ## Subheader 3:  Meaningful object, song, food 
