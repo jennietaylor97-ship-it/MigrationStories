@@ -49,7 +49,7 @@ We didn’t cross the border; the border crossed us." Through the story of the A
 
 ## 1: The Journey 
 
-The first was in connection to Onate’s expedition and the second was with Diego Gonzales de Apodaca in 1615 as a soldier serving the Spanish crown. Diego married Sebastiana de Garcia and their families joined and grew throughout New Mexico. Tomas explained that there is no story explaining why the family chose New Mexico other than for military orders. When the Government changed from Spanish rule to Mexico (New Spain) in 1821, and then from Mexico to the United States in 1848 (following the Mexican American War), that is when his family officially became U.S. Citizens. 
+The migration of the Apodaca family is a story based on duty rather than choice. Tomas Taylor’s ancestors were soldiers under the Oñate expedition, and by 1615, the family had staked their claim in New Mexico through the marriage of Diego Gonzales de Apodaca and Sebastiana de Garcia. For two centuries, they existed under the ruling hand of the Spanish Crown, anchored to the land they believed was theirs by divine right and unwavering service. However, History writes its own story. When the political tides turned, first from Spain to Mexico, and then after the chaos of the Mexican American War in 1848, the borders shifted around the people living in the area, now known as New Mexico, in an unexpected way.  
 
 
 ## Subheader 2: Personal context and impact on family (4-8 words)
@@ -66,7 +66,7 @@ The first was in connection to Onate’s expedition and the second was with Dieg
 
 {% include essay/audio.html
   file="audio/migration-story.mp3"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  caption="Tomas Taylor, speaking about the Apodaca migration story with changing borders, (Taylor 2026). Interview by Jennifer Taylor, Rio Rancho, November 1, 2026."
 %}
 
 Use a sentence or two to introduce the clip and explain why you chose it.
