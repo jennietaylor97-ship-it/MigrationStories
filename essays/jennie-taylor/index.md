@@ -45,7 +45,7 @@ lead-image-caption: "This image shows a Mestizo that symbolized the merging of t
   ============================================================
 {% endcomment %}
 
-This is a sample introduction. In a finished essay, this paragraph introduces readers to your family migration story:  naming who they are and their relationship to the student, why they moved, where they moved from and where they settled.It names the people and places and gives just enough background to make readers curious. A student would write about 100 to 120 words here. 
+We didn’t cross the border; the border crossed us." Through the story of the Apodaca family—from 16th-century soldiers in Mexico City to migrant farmers in Colorado—I interview my husband, Tomas Taylor, to trace the path of a family whose roots were planted deep before the lines on the map ever shifted. Join us as we explore what it truly means to belong in a land that has been home for centuries. 
 
 ## 1: The Journey 
 
