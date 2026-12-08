@@ -71,7 +71,7 @@ The migration of the Apodaca family is a story based on duty rather than choice.
 
 Rooted Before the Border
 
-For the Apodaca family, the concept of "migration" is a misnomer; their history is defined by deep ancestral ties to the land long before the formation of modern borders. Rather than a voluntary journey driven by personal push or pull factors, their presence in New Mexico originated from colonial military obligations under the Spanish Crown. The family experienced multiple forced disruptions as the region transitioned through four distinct political regimes: Indigenous territory, New Spain, Mexico, and the United States. Consequently, the family’s story is not one of relocation, but of endurance—underscoring the sentiment that "we didn't cross the border, the border crossed us." 
+For the Apodaca family, the concept of "migration" is a misnomer; their history is defined by deep ancestral ties to the land long before the formation of modern borders. Rather than a voluntary journey driven by personal push or pull factors, their presence in New Mexico originated from colonial military obligations under the Spanish Crown. The family experienced multiple forced disruptions as the region transitioned through four distinct political regimes: Indigenous territory, New Spain, Mexico, and the United States. Consequently, the family’s story is not one of relocation, but of endurance, emphasizing the sentiment that "we didn't cross the border, the border crossed us." 
 
 
 ## Subheader 3:  Meaningful object, song, food 
