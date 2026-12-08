@@ -23,7 +23,7 @@ summary: "Through the Apodaca family, this essay shows how conquest and systemic
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/mestizo-art.HEIC
 lead-image-alt: "Mestizo Art by Tomas Taylor"
-lead-image-caption: "This image shows a Mestizo image that symbolized the merging of two cultures, the Spanish Conquistador, the Native Mexica and the middle union are represented, from the Apodaca Family art Tomas Taylor, 2016 Rio Rancho, New Mexico."
+lead-image-caption: "This image shows a Mestizo that symbolized the merging of two cultures, the Spanish Conquistador, the Native Mexica and the middle union are represented, from the Apodaca Family art Tomas Taylor, 2016 Rio Rancho, New Mexico."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
