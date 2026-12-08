@@ -45,7 +45,7 @@ lead-image-caption: "This image shows a Mestizo that symbolized the merging of t
   ============================================================
 {% endcomment %}
 
-We didn’t cross the border; the border crossed us." Through the story of the Apodaca family—from 16th-century soldiers in Mexico City to migrant farmers in Colorado—I interview my husband, Tomas Taylor, to trace the path of a family whose roots were planted deep before the lines on the map ever shifted. Join us as we explore what it truly means to belong in a land that has been home for centuries. 
+We didn’t cross the border; the border crossed us." Through the story of the Apodaca family,from 16th-century soldiers in Mexico City to migrant farmers in Colorado, I interview my husband, Tomas Taylor, to trace the path of a family whose roots were planted deep before the lines on the map ever shifted. Join us as we explore what it truly means to belong in a land that has been home for centuries. 
 
 ## 1: The Journey 
 
