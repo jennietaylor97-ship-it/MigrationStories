@@ -7,7 +7,7 @@
 layout: essay
 
 # Title of your project
-title: The Apodaca Family History
+title: Overnight Citizens: Four Centuries of Apodaca Family Migration in New Mexico  
 
 # Your name and course (shown under the title)
 student: Jennifer Taylor
@@ -17,12 +17,12 @@ course: "US Immigration History, Fall 2026"
 kicker: "Place to Place"
 
 # One sentence that appears on the home page card and under the title
-summary: "One sentence that tells readers what your family's migration story is about."
+summary: "Through the Apodaca family, this essay shows how conquest and systemic exclusion shaped Mexican American identity in New Mexico."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/mestizo-art.HEIC
-lead-image-alt: "Short description of the image for screen readers"
+lead-image-alt: "Mestizo Art by Tomas Taylor"
 lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
