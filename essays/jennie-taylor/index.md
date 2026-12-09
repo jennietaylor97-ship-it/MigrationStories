@@ -77,9 +77,9 @@ For the Apodaca family, the concept of "migration" is a misnomer; their history 
 ## Subheader 3:  Meaningful object, song, food 
 
  {% include essay/figure.html
-  image="images/apodaca-tomas-mom.heic"
-  alt="Placeholder for a photograph of an important object or place"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+  image="images/mestizo-art.HEIC"
+  alt="Mestizo Art by Tomas Taylor"
+  caption="This image shows a Mestizo that symbolized the merging of two cultures, the Spanish Conquistador, the Native Mexica and the middle union are represented, from the Apodaca Family art Tomas Taylor, 2016 Rio Rancho, New Mexico."
 %}
 
  This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
