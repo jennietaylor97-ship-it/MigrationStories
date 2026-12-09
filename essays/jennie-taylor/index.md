@@ -21,9 +21,9 @@ summary: "Through the Apodaca family, this essay shows how conquest and systemic
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: images/mestizo-art.HEIC
-lead-image-alt: "Mestizo Art by Tomas Taylor"
-lead-image-caption: "This image shows a Mestizo that symbolized the merging of two cultures, the Spanish Conquistador, the Native Mexica and the middle union are represented, from the Apodaca Family art Tomas Taylor, 2016 Rio Rancho, New Mexico."
+lead-image: images/apodaca-family-photo.jpg
+lead-image-alt: "Apodaca Family 1964"
+lead-image-caption: "This image shows the Apodaca family in the 1960s taken in their home located in Denver, Colorado, from the Apodaca Family photo album provided by Tomas Taylor, 1964. Denver, Colorado."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
