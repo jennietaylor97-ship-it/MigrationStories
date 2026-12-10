@@ -119,8 +119,17 @@ This concluding section addresses your experience of doing this project. What di
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Taylor, Tomas. Oral history interview. Interviewed by Jennifer Taylor. Rio Rancho, NM, November 1, 2026.
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Abu El-Haj, Thea Renda. Unsettled Belonging: Educating Palestinian American Youth After 9/11. Chicago: University of Chicago Press, 2015
+
+Leaños, John Jota. “Frontera! Revolt and Rebellion on the Río Grande.” John Jota Leaños. Accessed November 27, 2026. https://www.leanos.net/animation/frontera.
+
+Menchaca, Martha. “Chicano Indianism: A Historical Account of Racial Repression in the United States.” American Ethnologist 20, no. 3 (1993): 583–603. http://www.jstor.org/stable/646643.
+
+Molina, Natalia. 2010. ""In a Race All Thier Own": The Quest to Make Mexicans Eligible for U.S. Citizenship." Pacific Historical Review 169.
+
+
+
