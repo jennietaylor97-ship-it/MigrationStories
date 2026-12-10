@@ -86,11 +86,11 @@ The Apodaca family migration story is very similar to the readings we have compl
   caption="This image shows a Mestizo that symbolized the merging of two cultures, the Spanish Conquistador, the Native Mexica and the middle union are represented, from the Apodaca Family art Tomas Taylor, 2016 Rio Rancho, New Mexico."
 %}
 
- "The painting says what words struggle to say. At its center, a jaguar-crowned face stares straight at us, solemn and unmoved, a keeper of the Mexica line. On either side, two profiles in hats and helmets turn inward, the Spanish soldiers who arrived to conquer. Behind them all, a red like fire and old blood. Tomas's family stands in the middle of that frame, descended from both sides, belonging fully to neither story alone.
+ The painting says what words struggle to say. At its center, a jaguar-crowned face stares straight at us, solemn and unmoved, a keeper of the Mexica line. On either side, two profiles in hats and helmets turn inward, the Spanish soldiers who arrived to conquer. Behind them all, a red like fire and old blood. Tomas's family stands in the middle of that frame, descended from both sides, belonging fully to neither story alone.
  
- Within the U.S. racial hierarchy, the Mestizo identity of people of Mexican descent took on complex, shifting meanings. While many felt pressured to prioritize their Spanish heritage to claim whiteness, Menchaca argues that Mexican-origin people maintained a persistent Indigenous consciousness, ultimately linking this history of racial marginalization to the experiences of contemporary Chicanos (Menchaca, 1993)".
+ Within the U.S. racial hierarchy, the Mestizo identity of people of Mexican descent took on complex, shifting meanings. While many felt pressured to prioritize their Spanish heritage to claim whiteness, Menchaca argues that Mexican-origin people maintained a persistent Indigenous consciousness, ultimately linking this history of racial marginalization to the experiences of contemporary Chicanos (Menchaca, 1993).
 
-## Subheader 4: 4-8 words Identity and Place in Society
+## 4: The Shift from Mestizo to Chicano Identity
 
 {% include essay/figure.html
   image="/essays/template/images/placeholder.svg"
@@ -98,7 +98,9 @@ The Apodaca family migration story is very similar to the readings we have compl
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+For the Apodaca family, identity has never been a simple label; it has been a battleground. In New Mexico, where cultural lineage is often fragmented into a dozen different definitions, the Apodacas found clarity through adversity. Facing systemic mistreatment in both the fields and the cities, they established a purposeful identity as proud Chicanos and Mexican Americans.
+
+Their history is woven into the fabric of the American Southwest’s most influential movements; from the 1940s through today, they have stood alongside activists like Corky Gonzales and Reyes López Tijerina, fighting for land rights and civil justice. At the heart of their defiance is a powerful, unshakable truth: they consider themselves "original Americans" who were rooted in this soil long before any border was drawn. For the Apodacas, claiming their identity wasn't just a choice it was an act of survival and a redemption of their history (Taylor 2026). 
 
 
 ## Subheader 5: What this project taught me 
