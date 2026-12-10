@@ -107,12 +107,13 @@ We see a similar awakening in "Unsettled Belonging: Educating Palestinian Americ
 
 ## 5: What this project taught me 
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+Through this oral history project, I've uncovered so much about my husband's family history that I never knew. Overall, it's taught me how the transition toward Mexican American identity was not a loss of heritage for the Apadaca family, but a testament to their own perseverance. The beauty of their story lies in how they rebuilt their lives in the face of policies designed to erase them, proving that their heritage is defined not by labels society attempts to impose, but by the pride and community they actively reclaim.
+
+"We are not migrants, we are not imports, we are not foreigners, and we are not illegal in our own land, and the land that we have built, and continue to build to this day." Tomas Taylor 2026
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
-  
-  "We are not migrants, we are not imports, we are not foreigners, and we are not illegal in our own land, and the land that we have built, and continue to build to this day."
+
 
   {% include typography/pullquote.html text="\"put your quotation here\"" %}
 {% endcomment %}
