@@ -111,8 +111,10 @@ This concluding section addresses your experience of doing this project. What di
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
+  
+  "We are not migrants, we are not imports, we are not foreigners, and we are not illegal in our own land, and the land that we have built, and continue to build to this day."
 
-  {% include typography/pullquote.html text="\"We are not migrants, we are not imports, we are not foreigners, and we are not illegal in our own land, and the land that we have built, and continue to build to this day.\"" %}
+  {% include typography/pullquote.html text="\"put your quotation here\"" %}
 {% endcomment %}
 
 ## References
