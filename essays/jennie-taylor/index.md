@@ -93,7 +93,7 @@ The Apodaca family migration story is very similar to the readings we have compl
 ## 4: The Shift from Mestizo to Chicano Identity
 
 {% include essay/figure.html
-  image="images/rodolfo-corky-gonzales.jpg"
+  image="images/denver-post-corky-gonzales.jpg"
   alt="Picture of Corky Gonzales"
   caption="Rodolfo "Corky" Gonzales, Mexican American boxer, writer, and civil rights activist, who became a leading figure in the Chicano Movement of the 1960s and 1970s. Encyclopedia Britannica, August 7, 2026."
 %}
