@@ -78,7 +78,7 @@ For the Apodaca family, the concept of "migration" is a mischaracterization; the
 The Apodaca family migration story is very similar to the readings we have completed in the U.S. Immigration History class. In the article, “In a Race All Their Own: The Quest to Make Mexicans Ineligible for U.S. Citizenship” it speaks of the Treaty of Guadalupe Hidalgo in 1848. “In the wake of the U.S. Mexican War, the Treaty of Guadalupe Hidalgo established Mexicans’ eligibility in 1848.” It then explains how it happened, “The treaty preempted the need to discuss race by making U.S. citizenship available to those Mexicans who remained in the annexed territories, basing their eligibility on their own nationality, irrespective of race.” (Molina 2010). This article links perfectly to the migration story as it was a factor in how the Apodaca family became overnight citizens.
 
 
-## Subheader 3:  Meaningful object, song, food 
+## 3:  Mestizo: The Merging of Two Cultures  
 
  {% include essay/figure.html
   image="images/mestizo-art.HEIC"
