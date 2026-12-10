@@ -86,7 +86,9 @@ The Apodaca family migration story is very similar to the readings we have compl
   caption="This image shows a Mestizo that symbolized the merging of two cultures, the Spanish Conquistador, the Native Mexica and the middle union are represented, from the Apodaca Family art Tomas Taylor, 2016 Rio Rancho, New Mexico."
 %}
 
- "The painting says what words struggle to say. At its center, a jaguar-crowned face stares straight at us, solemn and unmoved, a keeper of the Mexica line. On either side, two profiles in hats and helmets turn inward, the Spanish soldiers who arrived to conquer. Behind them all, a red like fire and old blood. Tomas's family stands in the middle of that frame, descended from both sides, belonging fully to neither story alone." If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+ "The painting says what words struggle to say. At its center, a jaguar-crowned face stares straight at us, solemn and unmoved, a keeper of the Mexica line. On either side, two profiles in hats and helmets turn inward, the Spanish soldiers who arrived to conquer. Behind them all, a red like fire and old blood. Tomas's family stands in the middle of that frame, descended from both sides, belonging fully to neither story alone.
+ 
+ Within the U.S. racial hierarchy, the Mestizo identity of people of Mexican descent took on complex, shifting meanings. While many felt pressured to prioritize their Spanish heritage to claim whiteness, Menchaca argues that Mexican-origin people maintained a persistent Indigenous consciousness, ultimately linking this history of racial marginalization to the experiences of contemporary Chicanos (Menchaca, 1993)".
 
 ## Subheader 4: 4-8 words Identity and Place in Society
 
