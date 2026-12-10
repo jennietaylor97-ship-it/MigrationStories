@@ -105,14 +105,14 @@ Their story is deeply tied to the major movements of the American Southwest; fro
 We see a similar awakening in "Unsettled Belonging: Educating Palestinian American Youth After 9/11," where Zayd Taher, a Palestinian American teen, once downplayed his roots by calling himself “Spanish.” Living near Ramallah for two years changed everything; facing the constant pressure of military occupation forced him to confront his identity head-on (Abu El-Haj 2015). Much like the Apodacas, who found clarity through their own battles for justice, Zayd realized that his identity wasn't just a label, it was a form of resistance. Whether it was the Apodacas fighting for land rights or Zayd learning that his American freedoms didn't apply in the West Bank, both stories show how adversity can root someone deeply in their heritage.
 
 
-## Subheader 5: What this project taught me 
+## 5: What this project taught me 
 
 This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
 
-  {% include typography/pullquote.html text="\"A short, powerful line from your interview.\"" %}
+  {% include typography/pullquote.html text="\"We are not migrants, we are not imports, we are not foreigners, and we are not illegal in our own land, and the land that we have built, and continue to build to this day.\"" %}
 {% endcomment %}
 
 ## References
