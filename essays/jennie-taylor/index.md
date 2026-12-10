@@ -54,7 +54,7 @@ The migration of the Apodaca family is a story based on duty rather than choice.
 The short film, Frontera! Revolt and Rebellion on the Rio Grande illustrated the Oñate Expedition as he and his soldiers arrived in the upper Rio Grande in 1595 on a mission to colonize the territory and convert the Pueblo people to Christianity. The terror that ensued was far from what one would consider civilized. He brought unthinkable atrocities against the indigenous people (Leaños 2014). This film connected the class discussions to the Apodaca migration story because it provided the history of colonization, in particular, Oñate’s Expedition through present day New Mexico.
 
 
-## Subheader 2: Personal context and impact on family (4-8 words)
+## 2: Ancestry in Connection to the Land
 
 {% comment %}
   AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
