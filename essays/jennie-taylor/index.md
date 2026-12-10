@@ -95,7 +95,7 @@ The Apodaca family migration story is very similar to the readings we have compl
 {% include essay/figure.html
   image="images/denver-post-corky-gonzales.jpg"
   alt="Picture of Corky Gonzales"
-  caption="Rodolfo Corky Gonzales, Mexican American boxer, writer, and civil rights activist, who became a leading figure in the Chicano Movement of the 1960s and 1970s. Encyclopedia Britannica, August 7, 2026."
+  caption="Rodolfo Corky Gonzales, Mexican American boxer, writer, and civil rights activist, who became a leading figure in the Chicano Movement of the 1960s and 1970s. The Denver Post, February 24, 2015."
 %}
 
 For the Apodaca family, identity has never been a simple label; it has been a battleground. In New Mexico, where cultural lineage is often fragmented into a dozen different definitions, the Apodacas found clarity through adversity. Facing systemic mistreatment in both the fields and the cities, they established a purposeful identity as proud Chicanos and Mexican Americans.
